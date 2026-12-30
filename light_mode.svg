@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" font-family="Consolas, Monaco, monospace" font-size="16">
+  <rect width="985" height="530" rx="15" fill="#f6f8fa"/>
+  <g fill="#24292f" font-weight="700">
+    <text x="15" y="30">      .-.</text>
+    <text x="15" y="50">     (   )  .----------------.</text>
+    <text x="15" y="70">      \ /  /  rayhan@lixub  /</text>
+    <text x="15" y="90">       O  &lt;----------------'</text>
+    <text x="15" y="110">      /|\\</text>
+    <text x="15" y="130">      / \\</text>
+  </g>
+  <g fill="#24292f">
+    <text x="390" y="30" font-weight="700">rayhan@lixub</text>
+    <text x="390" y="50" fill="#c2cfde">. </text><text x="408" y="50" fill="#953800">OS</text><text x="434" y="50" fill="#c2cfde">: ........ Arch Linux + Hyprland</text>
+    <text x="390" y="70" fill="#c2cfde">. </text><text x="408" y="70" fill="#953800">Role</text><text x="456" y="70" fill="#c2cfde">: ...... Full-Stack &amp; Android Developer</text>
+    <text x="390" y="90" fill="#c2cfde">. </text><text x="408" y="90" fill="#953800">Host</text><text x="456" y="90" fill="#c2cfde">: ...... Universitas Negeri Semarang</text>
+    <text x="390" y="110" fill="#c2cfde">. </text><text x="408" y="110" fill="#953800">Focus</text><text x="464" y="110" fill="#c2cfde">: .... Kotlin, Laravel, Node.js, Socket.IO</text>
+    <text x="390" y="130" fill="#c2cfde">. </text><text x="408" y="130" fill="#953800">Editor</text><text x="472" y="130" fill="#c2cfde">: ... VS Code / Android Studio</text>
+    <text x="390" y="150" fill="#c2cfde">. </text>
+
+    <text x="390" y="180" font-weight="700">- Languages &amp; Tools -</text>
+    <text x="390" y="200" fill="#c2cfde">. </text><text x="408" y="200" fill="#953800">Programming</text><text x="528" y="200" fill="#c2cfde">: Kotlin, PHP, JavaScript, TypeScript, Python</text>
+    <text x="390" y="220" fill="#c2cfde">. </text><text x="408" y="220" fill="#953800">Frameworks</text><text x="510" y="220" fill="#c2cfde">: . Android, Laravel, Node.js, Express</text>
+    <text x="390" y="240" fill="#c2cfde">. </text><text x="408" y="240" fill="#953800">Databases</text><text x="504" y="240" fill="#c2cfde">: .. MySQL, SQLite</text>
+    <text x="390" y="260" fill="#c2cfde">. </text><text x="408" y="260" fill="#953800">Environment</text><text x="522" y="260" fill="#c2cfde">: Arch Linux, Git, Docker</text>
+
+    <text x="390" y="300" font-weight="700">- Featured Projects -</text>
+    <text x="390" y="320" fill="#c2cfde">. </text><text x="408" y="320" fill="#953800">Interface-Game</text><text x="528" y="320" fill="#0a3069">: Real-time multiplayer card game</text>
+    <text x="390" y="340" fill="#c2cfde">. </text><text x="408" y="340" fill="#953800">e-arsip</text><text x="478" y="340" fill="#0a3069">: Laravel digital archiving system</text>
+    <text x="390" y="360" fill="#c2cfde">. </text><text x="408" y="360" fill="#953800">AetherAgent</text><text x="522" y="360" fill="#0a3069">: MCP server and local admin dashboard</text>
+    <text x="390" y="380" fill="#c2cfde">. </text><text x="408" y="380" fill="#953800">Gemoy</text><text x="460" y="380" fill="#0a3069">: Kotlin Android project</text>
+
+    <text x="390" y="420" font-weight="700">- Connect -</text>
+    <text x="390" y="440" fill="#c2cfde">. </text><text x="408" y="440" fill="#953800">GitHub</text><text x="470" y="440" fill="#0a3069">: github.com/LixUb</text>
+    <text x="390" y="460" fill="#c2cfde">. </text><text x="408" y="460" fill="#953800">LinkedIn</text><text x="490" y="460" fill="#0a3069">: linkedin.com/in/nullhafiz</text>
+    <text x="390" y="480" fill="#c2cfde">. </text><text x="408" y="480" fill="#953800">Email</text><text x="460" y="480" fill="#0a3069">: hfzrayy@gmail.com</text>
+  </g>
+</svg>
